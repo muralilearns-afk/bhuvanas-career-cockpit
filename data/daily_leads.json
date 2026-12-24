@@ -1,153 +1,93 @@
 {
-  "last_updated": "2026-12-23 03:03",
+  "last_updated": "2026-12-24 03:01",
   "leads": [
     {
-      "id": "6ec7424934cb",
+      "id": "b5445d4746e1",
       "company": "\u21b3",
-      "title": "Product Management Intern \ud83d\udec2",
-      "location": "Westerville, OH",
+      "title": "College Data Analytics Intern",
+      "location": "Troy, MI",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "e778cd6e9ab0",
+      "id": "4c74007841e6",
       "company": "\u21b3",
-      "title": "Controls, Automation & Embedded Software Intern \ud83d\udec2",
-      "location": "Palo Alto, CA",
+      "title": "Data Analyst Intern",
+      "location": "Houston, TX",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "664e0714d7b3",
+      "id": "a498e207499c",
       "company": "\u21b3",
-      "title": "Software Engineering Intern",
-      "location": "Nisku, Canada",
-      "country": "Canada",
-      "date_found": "2026-12-23",
+      "title": "Clinical Solutions Data Engineering Intern",
+      "location": "San Diego, CA",
+      "country": "United States",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "be6d8f9dc56e",
-      "company": "\u21b3",
-      "title": "Artificial Intelligence, Machine Learning, & Data Intern \ud83d\udec2",
-      "location": "Palo Alto, CA",
+      "id": "b9fb58655c31",
+      "company": "Western Digital",
+      "title": "Information Technology Intern",
+      "location": "San Jose, CA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "fa7f1ac1e39d",
-      "company": "\u21b3",
-      "title": "SAP Programming/ABAP Intern",
-      "location": "Hopkins, MN",
+      "id": "48ac5fc2e481",
+      "company": "Weave",
+      "title": "Data Engineer Intern",
+      "location": "Lehi, UT",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "b03cc688b11a",
-      "company": "\u21b3",
-      "title": "AI Developer Intern, HR Technology and Workforce Intelligence",
-      "location": "Bellevue, WA",
+      "id": "37b3f4cd942f",
+      "company": "Wavestone",
+      "title": "Undergraduate Cybersecurity Intern \ud83d\udec2",
+      "location": "Pittsburgh, PA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "d3bfd05e20ed",
-      "company": "\u21b3",
-      "title": "Cybersecurity Intern \ud83d\udec2",
-      "location": "Palo Alto, CA",
+      "id": "0dae67fd3907",
+      "company": "Veolia",
+      "title": "Manufacturing Software Engineer Intern",
+      "location": "Boulder, CO",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "120c6e388ad0",
-      "company": "\u21b3",
-      "title": "Hardware Test and Reliability Intern",
-      "location": "San Mateo, CA",
+      "id": "df2be6f55122",
+      "company": "Vallourec",
+      "title": "Business Development Data & Analytics Intern",
+      "location": "Houston, TX",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "bf1a92961191",
-      "company": "\u21b3",
-      "title": "Software Engineer Intern",
-      "location": "San Francisco, CA",
+      "id": "0f8a8ca13e9e",
+      "company": "United Educators",
+      "title": "Data Engineer Intern",
+      "location": "Bethesda, MD",
       "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "1ddd53ee34e1",
-      "company": "Zoox",
-      "title": "Software Engineer Intern, Mobile Developer Experience",
-      "location": "Foster City, CA",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "fa548af863fb",
-      "company": "WPS",
-      "title": "Applications Integration Intern",
-      "location": "Boise, ID",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "87e380ff44ad",
-      "company": "Vertiv",
-      "title": "Product Management Intern, MBA \ud83d\udec2",
-      "location": "Delaware, OH",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "48adc81ecf3b",
-      "company": "The Toro Company",
-      "title": "IT Business Analyst Intern, Ditch Witch \ud83d\udec2",
-      "location": "Perry, OK",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "4f0a49bb8c11",
-      "company": "Textron",
-      "title": "Software Engineer 1 Intern",
-      "location": "Hunt Valley, MD</br>Cockeysville, MD",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "541c0c10338a",
-      "company": "TerraPower",
-      "title": "Digital Twin Developer Intern",
-      "location": "Bellevue, WA",
-      "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
@@ -155,49 +95,9 @@
       "id": "8213faee30ad",
       "company": "TD Synnex",
       "title": "AI Pioneer Intern",
-      "location": "Greenville, SC</br>Gilbert, AZ</br>Clearwater, FL",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "7d2360e2ce5f",
-      "company": "Takeda",
-      "title": "Business Excellence Intern",
-      "location": "Round Lake, IL",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "55959967d4d1",
-      "company": "T-Mobile",
-      "title": "CyberSecurity Engineer Intern",
-      "location": "Atlanta, GA",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "05005c562ddf",
-      "company": "Synopsys",
-      "title": "AI Intern",
-      "location": "Sunnyvale, CA",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "d25bbf283e4c",
-      "company": "Substrate",
-      "title": "Systems Software Engineer Intern",
-      "location": "San Francisco, CA",
-      "country": "United States",
-      "date_found": "2026-12-23",
+      "location": "Mississauga, Canada",
+      "country": "Canada",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
@@ -207,7 +107,7 @@
       "title": "Finance & Strategy Intern",
       "location": "San Francisco, New York",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://stripe.com/jobs/search?gh_jid=8496305"
     },
@@ -217,7 +117,7 @@
       "title": "Financial Data Analyst Intern, Technical Operations",
       "location": "Singapore",
       "country": "Singapore",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://stripe.com/jobs/search?gh_jid=8186442"
     },
@@ -227,7 +127,7 @@
       "title": "High School Internship, Software Engineering (Summer 2027)",
       "location": "Seattle, San Francisco",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://stripe.com/jobs/search?gh_jid=8241260"
     },
@@ -235,21 +135,21 @@
       "id": "cfa609fde4a8",
       "company": "Stripe",
       "title": "Master's Machine Learning Engineer, Intern",
-      "location": "Toronto",
+      "location": "San Francisco, New York City, Seattle",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
-      "url": "https://stripe.com/jobs/search?gh_jid=8333122"
+      "url": "https://stripe.com/jobs/search?gh_jid=8333074"
     },
     {
       "id": "f3f4c181a372",
       "company": "Stripe",
       "title": "PhD Machine Learning Engineer, Intern",
-      "location": "San Francisco, New York City, Seattle",
+      "location": "Toronto",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
-      "url": "https://stripe.com/jobs/search?gh_jid=8328662"
+      "url": "https://stripe.com/jobs/search?gh_jid=8328664"
     },
     {
       "id": "2d71a305a26f",
@@ -257,7 +157,7 @@
       "title": "Product Design Intern",
       "location": "Toronto",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://stripe.com/jobs/search?gh_jid=8332683"
     },
@@ -267,7 +167,7 @@
       "title": "Software Engineer, Intern",
       "location": "London",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://stripe.com/jobs/search?gh_jid=8130867"
     },
@@ -275,11 +175,11 @@
       "id": "55c4a2b66b95",
       "company": "Stripe",
       "title": "Software Engineer, Intern (Summer)",
-      "location": "Toronto",
+      "location": "San Francisco, Seattle, New York City",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
-      "url": "https://stripe.com/jobs/search?gh_jid=8130805"
+      "url": "https://stripe.com/jobs/search?gh_jid=8128745"
     },
     {
       "id": "be57c4b41407",
@@ -287,27 +187,37 @@
       "title": "Software Engineer, Intern (Summer or Winter)",
       "location": "Dublin",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://stripe.com/jobs/search?gh_jid=8097801"
     },
     {
-      "id": "ebcb51f44876",
-      "company": "Skydio",
-      "title": "Flight Test Intern",
-      "location": "San Mateo, CA",
+      "id": "7d5f74f9d1af",
+      "company": "Stoke Space",
+      "title": "Software Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Kent, WA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "4e34578a6fe1",
-      "company": "Savannah River National Laboratory",
-      "title": "Global Security Software Engineer Undergraduate Intern",
-      "location": "Aiken, SC",
+      "id": "6b60ddec0731",
+      "company": "Sophinea",
+      "title": "Mobile App Developer Intern",
+      "location": "Manassas, VA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "7b950ffdabce",
+      "company": "Silna Health",
+      "title": "AI Deployment Analyst Intern",
+      "location": "New York, NY",
+      "country": "United States",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
@@ -317,7 +227,7 @@
       "title": "Capital Markets Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417892?t=gh_src=&gh_jid=8417892"
     },
@@ -327,7 +237,7 @@
       "title": "Corporate and Commercial Legal Intern (Summer 2027)",
       "location": "Washington, DC",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8415840?t=gh_src=&gh_jid=8415840"
     },
@@ -337,7 +247,7 @@
       "title": "Corporate Finance Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8357464?t=gh_src=&gh_jid=8357464"
     },
@@ -347,7 +257,7 @@
       "title": "Corporate Systems Intern (Summer 2027)",
       "location": "Menlo Park, CA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8383411?t=gh_src=&gh_jid=8383411"
     },
@@ -357,7 +267,7 @@
       "title": "Corporate Treasury Operations Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417835?t=gh_src=&gh_jid=8417835"
     },
@@ -367,7 +277,7 @@
       "title": "Crypto Compliance Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8421058?t=gh_src=&gh_jid=8421058"
     },
@@ -377,7 +287,7 @@
       "title": "Crypto Legal Intern (Summer 2027)",
       "location": "Washington, DC",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417792?t=gh_src=&gh_jid=8417792"
     },
@@ -387,7 +297,7 @@
       "title": "Crypto Partnership Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8193710?t=gh_src=&gh_jid=8193710"
     },
@@ -397,7 +307,7 @@
       "title": "Enterprise Risk Management Intern (Summer 2027)",
       "location": "Washington, DC",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8421861?t=gh_src=&gh_jid=8421861"
     },
@@ -407,7 +317,7 @@
       "title": "Enterprise Security Intern (Summer 2027)",
       "location": "Menlo Park, CA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312"
     },
@@ -417,7 +327,7 @@
       "title": "External Affairs Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8430292?t=gh_src=&gh_jid=8430292"
     },
@@ -427,7 +337,7 @@
       "title": "Finance and Strategy Intern (Summer 2027)",
       "location": "Menlo Park, CA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8421830?t=gh_src=&gh_jid=8421830"
     },
@@ -437,7 +347,7 @@
       "title": "Financial Analyst Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8430220?t=gh_src=&gh_jid=8430220"
     },
@@ -447,7 +357,7 @@
       "title": "Financial Reporting Intern (Summer 2027)",
       "location": "Menlo Park, CA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8475675?t=gh_src=&gh_jid=8475675"
     },
@@ -457,7 +367,7 @@
       "title": "Government Affairs Intern (Summer 2027)",
       "location": "Washington, DC",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8415762?t=gh_src=&gh_jid=8415762"
     },
@@ -467,7 +377,7 @@
       "title": "Internal Audit Intern (Summer 2027)",
       "location": "Chicago, IL",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8412547?t=gh_src=&gh_jid=8412547"
     },
@@ -477,7 +387,7 @@
       "title": "Internal Communications Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8412429?t=gh_src=&gh_jid=8412429"
     },
@@ -487,7 +397,7 @@
       "title": "Investment Analyst MBA Intern, Robinhood Ventures (Summer 2027)",
       "location": "Menlo Park, CA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8198187?t=gh_src=&gh_jid=8198187"
     },
@@ -497,7 +407,7 @@
       "title": "Investor Relations Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8421891?t=gh_src=&gh_jid=8421891"
     },
@@ -507,7 +417,7 @@
       "title": "People Partner Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8197614?t=gh_src=&gh_jid=8197614"
     },
@@ -517,7 +427,7 @@
       "title": "Product Design Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8406644?t=gh_src=&gh_jid=8406644"
     },
@@ -527,7 +437,7 @@
       "title": "Product Regulatory and Privacy Intern (Summer 2027)",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8422091?t=gh_src=&gh_jid=8422091"
     },
@@ -537,7 +447,7 @@
       "title": "Security Risk Management Intern (Summer 2027)",
       "location": "Menlo Park, CA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8207970?t=gh_src=&gh_jid=8207970"
     },
@@ -547,57 +457,77 @@
       "title": "Software Engineering Intern, iOS (Summer 2027)",
       "location": "Menlo Park, CA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
     },
     {
-      "id": "f033279ec856",
-      "company": "Rivian",
-      "title": "Software Engineering Intern \ud83d\udec2",
-      "location": "Palo Alto, CA",
+      "id": "b22c91ae2600",
+      "company": "Robert Bosch LLC",
+      "title": "Software Engineering Intern, Agentic AI Platform",
+      "location": "Sunnyvale, CA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "3288331cd397",
-      "company": "Precision Drilling Corporation",
-      "title": "Data Developer Intern",
-      "location": "Calgary, Canada",
+      "id": "300e78fa929b",
+      "company": "QuEra Computing",
+      "title": "Applied AI Engineer Intern",
+      "location": "Boston, MA",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "9070dce3dd76",
+      "company": "Prospect Equities",
+      "title": "Backend / Frontend Developer Intern",
+      "location": "Chicago, IL",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "763ac9553ac4",
+      "company": "Port Authority NY NJ",
+      "title": "Roadside Tolling and Data Analytics Intern",
+      "location": "New York, NY",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "f06ef8490e99",
+      "company": "PCL Construction",
+      "title": "Student AI Developer Intern",
+      "location": "Edmonton, Canada",
       "country": "Canada",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "f24605aa9511",
-      "company": "Post Holdings",
-      "title": "Applied Analytics Intern",
-      "location": "St. Louis, MO",
+      "id": "c5f96308a848",
+      "company": "Panasonic North America",
+      "title": "Data Analytics Internal Audit Intern",
+      "location": "Newark, NJ",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "b61aa579785f",
-      "company": "PNC Financial Services",
-      "title": "Technology Undergraduate Intern",
-      "location": "<details><summary>6 locations</summary>Cleveland, OH</br>Birmingham, AL</br>Dallas, TX</br>Pittsburgh, PA</br>Phoenix, AZ</br>Denver, CO</details>",
+      "id": "50efec7fc615",
+      "company": "Panasonic Holdings",
+      "title": "Data Analytics and AI Intern, Cloud Applications",
+      "location": "Newark, NJ",
       "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "fa12d7d4752e",
-      "company": "Phoenix Contact",
-      "title": "Business Intelligence Intern",
-      "location": "Harrisburg, PA",
-      "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
@@ -607,7 +537,7 @@
       "title": "Deployment Strategist, Internship",
       "location": "Paris, France",
       "country": "France",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/774cf5c9-bf6a-4d77-bf60-d50ef1beb1a0"
     },
@@ -617,7 +547,7 @@
       "title": "Deployment Strategist, Internship - US Government",
       "location": "Honolulu, HI",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/a49d4181-a289-435a-b581-7f5af0497c8e"
     },
@@ -627,7 +557,7 @@
       "title": "Finance Operator Intern",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/bd7766c4-6aea-4b37-8d47-a8864bb9bd69"
     },
@@ -637,7 +567,7 @@
       "title": "Forward Deployed Software Engineer, Internship",
       "location": "Paris, France",
       "country": "France",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a"
     },
@@ -647,7 +577,7 @@
       "title": "Forward Deployed Software Engineer, Internship - Commercial",
       "location": "Seoul, South Korea",
       "country": "South Korea",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/2ad0ab10-34c3-410d-883b-8052864a95cd"
     },
@@ -657,7 +587,7 @@
       "title": "Forward Deployed Software Engineer, Internship - France",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/ac0dc094-2480-43c2-8495-26ade227ff4f"
     },
@@ -667,7 +597,7 @@
       "title": "Forward Deployed Software Engineer, Internship - UK Government",
       "location": "London, United Kingdom",
       "country": "United Kingdom",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/26e23f5d-083b-45aa-b223-1a6e43d960bf"
     },
@@ -677,7 +607,7 @@
       "title": "Forward Deployed Software Engineer, Internship - US Government",
       "location": "Honolulu, HI",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/315f695d-04d1-4a9a-848e-cb2bec7a997e"
     },
@@ -687,7 +617,7 @@
       "title": "Forward Deployed Software Engineer, Internship - Warp Speed",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb"
     },
@@ -697,7 +627,7 @@
       "title": "Information Security Engineer, Internship",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/ef725594-42dd-4f0d-ba8e-df8179dbc6cb"
     },
@@ -707,7 +637,7 @@
       "title": "Product Designer, Internship",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/1a935143-e857-480c-bc5a-ad625d754eb6"
     },
@@ -717,7 +647,7 @@
       "title": "Product Designer, Internship - US Government",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/8f7bbffa-92aa-4d25-9586-943b3322a27d"
     },
@@ -727,7 +657,7 @@
       "title": "Software Engineer, Internship",
       "location": "Singapore, Singapore",
       "country": "Singapore",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/3531977a-9b2f-40a0-a486-4eeb38e75fc1"
     },
@@ -737,7 +667,7 @@
       "title": "Software Engineer, Internship - Connectivity Platform and Product",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/130ee501-bd22-4d44-b651-39581ef97743"
     },
@@ -747,7 +677,7 @@
       "title": "Software Engineer, Internship - Data Connectors",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/45e4617d-d658-4b30-8dc9-378ca84a027a"
     },
@@ -757,7 +687,7 @@
       "title": "Software Engineer, Internship - Defense Tech",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/8bcf4f33-0a79-4248-bbfd-49ac4be9dd8e"
     },
@@ -767,7 +697,7 @@
       "title": "Software Engineer, Internship - Infrastructure",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/b229baac-494b-4a0d-9a13-2e38806e06f3"
     },
@@ -777,7 +707,7 @@
       "title": "Software Engineer, Internship - Privacy & Civil Liberties Engineering",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/09846827-b931-4a9f-bd64-c3bb8860187b"
     },
@@ -787,7 +717,7 @@
       "title": "Software Engineer, Internship - Production Infrastructure",
       "location": "Seattle, WA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/373367a9-3160-49d8-b7af-2efec062fad1"
     },
@@ -797,7 +727,7 @@
       "title": "Software Engineer, Internship - Query Engines",
       "location": "London, United Kingdom",
       "country": "United Kingdom",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963"
     },
@@ -807,7 +737,7 @@
       "title": "Software Engineer, Internship - Sovereign AI Systems",
       "location": "London, United Kingdom",
       "country": "United Kingdom",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e"
     },
@@ -817,7 +747,7 @@
       "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - Commercial",
       "location": "Chicago, IL",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/75cc1c09-8ebd-44c8-b3bc-d122cd1fecb3"
     },
@@ -827,7 +757,7 @@
       "title": "Year at Palantir - Forward Deployed Software Engineer, Internship - USG",
       "location": "Washington, D.C.",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/5c4c65c5-77da-4d36-856c-4ade87631019"
     },
@@ -837,57 +767,157 @@
       "title": "Year at Palantir - Software Engineer, Internship",
       "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Lever",
       "url": "https://jobs.lever.co/palantir/655f9937-a4ce-4e7d-80e2-a6659af07329"
     },
     {
-      "id": "c626552e90ab",
-      "company": "NVIDIA",
-      "title": "Treasury Accounting AI Solution Engineer Intern",
-      "location": "Santa Clara, CA",
+      "id": "6de51ebc070f",
+      "company": "Overview Energy",
+      "title": "Embedded Systems Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Ashburn, VA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "ee75301b3b96",
-      "company": "ManTech",
-      "title": "C/C++ Developer Intern",
-      "location": "Lexington Park, MD",
+      "id": "172e203d657b",
+      "company": "OceanX",
+      "title": "Data & AI Intern",
+      "location": "New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "048f06cae2e3",
+      "id": "d9562410abf8",
+      "company": "Northwell Health",
+      "title": "Software Engineer Intern, Urology",
+      "location": "Lake Success, NY",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "27a1506ef7df",
+      "company": "NHA",
+      "title": "Data Analytics Intern",
+      "location": "Grand Rapids, MI",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "3805bf31de0d",
+      "company": "New Western Acquisitions",
+      "title": "Software Development Intern",
+      "location": "Irving, TX",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "f0c4f0a7e357",
+      "company": "Neurocrine Biosciences",
+      "title": "R&D IT Analyst & Applied AI Intern",
+      "location": "San Diego, CA",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "8c41ea0da55b",
+      "company": "NetApp",
+      "title": "AI Intern",
+      "location": "San Jose, CA",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "6cb17f5188ed",
+      "company": "Murata",
+      "title": "Test Engineering Software Development Intern",
+      "location": "United States",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "e968b81ce578",
+      "company": "Medical Mutual of Ohio",
+      "title": "IT Intern",
+      "location": "Cleveland, OH",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "d2470f5a5de2",
+      "company": "MACOM",
+      "title": "Linear Photonics Software Engineering Intern",
+      "location": "Hamilton Township, NJ",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "1f5875d4dd61",
       "company": "Lockheed Martin",
-      "title": "AI Factory Apps Intern",
-      "location": "Remote</br>United States",
+      "title": "Cyber Software Engineer Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Herndon, VA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "d30c1f7692d4",
-      "company": "Leidos",
-      "title": "AI/Automation Development Intern, Assessment & Authorization",
-      "location": "Remote</br>United States",
+      "id": "af67c78ea1fb",
+      "company": "Kontoor Brands",
+      "title": "Information Security Intern",
+      "location": "Greensboro, NC",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "1b1c23b972bf",
-      "company": "Kodiak Robotics",
-      "title": "Software Intern",
-      "location": "Mountain View, CA",
+      "id": "f62d86fc0c40",
+      "company": "Koniag Cyber",
+      "title": "Cybersecurity Intern",
+      "location": "Minneapolis, MN",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "5ab9a608333a",
+      "company": "Kepler Communications Inc.",
+      "title": "Flight Software Engineer Intern",
+      "location": "Toronto, Canada",
+      "country": "Canada",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "a6ab12c7f492",
+      "company": "Kepler Communications Inc.",
+      "title": "Guidance, Navigation and Control (GNC) Software Intern",
+      "location": "Toronto, Canada",
+      "country": "Canada",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
@@ -897,47 +927,47 @@
       "title": "Embedded Software Engineering Intern",
       "location": "Toronto, Canada",
       "country": "Canada",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "4533d133f826",
-      "company": "Instead",
-      "title": "Software Engineering Intern",
-      "location": "San Francisco, CA",
+      "id": "35212bfa0766",
+      "company": "Heron Power",
+      "title": "Firmware Engineering Intern",
+      "location": "Scotts Valley, CA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "b79fb38e3619",
-      "company": "Indiana Department of Health",
-      "title": "Governor's Intern, Office of Data and Analytics",
-      "location": "Indianapolis, IN",
+      "id": "f585ebd25e30",
+      "company": "Henry Ford Health",
+      "title": "Data Analytics Intern",
+      "location": "Troy, MI",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "bcace173cf7e",
-      "company": "Illinois Tool Works",
-      "title": "Software Development Intern",
-      "location": "Remote</br>United States",
+      "id": "a2c1e7dd9040",
+      "company": "General Dynamics Information Technology",
+      "title": "Technical Intern \ud83c\uddfa\ud83c\uddf8",
+      "location": "Falls Church, VA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
     {
-      "id": "7a5a06538dcc",
-      "company": "Idaho National Laboratory",
-      "title": "Embedded Software Engineering Intern",
-      "location": "Idaho Falls, ID",
+      "id": "a049d9814c80",
+      "company": "Freeman",
+      "title": "Strategic Analytics Intern, TFC",
+      "location": "Dallas, TX",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
@@ -947,7 +977,7 @@
       "title": "PhD Intern, AI Applied Scientist (2027)",
       "location": "San Francisco, CA \u2022 New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/figma/jobs/6207801004?gh_jid=6207801004"
     },
@@ -957,7 +987,7 @@
       "title": "PhD Intern, Data Science (2027)",
       "location": "San Francisco, CA \u2022 New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/figma/jobs/6200626004?gh_jid=6200626004"
     },
@@ -967,7 +997,7 @@
       "title": "PhD Intern, Security Engineer (2027)",
       "location": "San Francisco, CA \u2022 New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/figma/jobs/6238015004?gh_jid=6238015004"
     },
@@ -977,7 +1007,7 @@
       "title": "Product Design Intern (2027)",
       "location": "San Francisco, CA \u2022 New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/figma/jobs/6180005004?gh_jid=6180005004"
     },
@@ -987,7 +1017,7 @@
       "title": "Software Engineer Intern (London, United Kingdom) (Summer 2027) ",
       "location": "London, England",
       "country": "United Kingdom",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/figma/jobs/6152695004?gh_jid=6152695004"
     },
@@ -997,17 +1027,47 @@
       "title": "Software Engineer Intern (Summer 2027)",
       "location": "San Francisco, CA \u2022 New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://boards.greenhouse.io/figma/jobs/6143238004?gh_jid=6143238004"
     },
     {
-      "id": "f31b160b0ff9",
-      "company": "Element Biosciences",
-      "title": "Embedded System Intern",
-      "location": "San Diego, CA",
+      "id": "4083f0bfebd9",
+      "company": "Faith Technologies",
+      "title": "Data Engineering Intern",
+      "location": "Menasha, WI",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "2e7d2f03cee6",
+      "company": "Fabri",
+      "title": "DevOps, IT & Cybersecurity Intern",
+      "location": "Billerica, MA",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "3376eb744fdf",
+      "company": "Evolv Technologies",
+      "title": "ML Engineer Intern, Edge AI & Model Optimization",
+      "location": "Waltham, MA",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "4a2f4a4aa825",
+      "company": "Entergy",
+      "title": "Data Scientist/Engineering Intern \ud83d\udec2",
+      "location": "New Orleans, LA",
+      "country": "United States",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
@@ -1017,7 +1077,7 @@
       "title": "Data Science Intern (2027 Start)",
       "location": "Mountain View, California",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866538002"
     },
@@ -1027,7 +1087,7 @@
       "title": "PhD GenAI Research Scientist Intern",
       "location": "San Francisco, California",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7011263002"
     },
@@ -1037,7 +1097,7 @@
       "title": "Product Design Intern (2027 Start)",
       "location": "San Francisco, California",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8787352002"
     },
@@ -1047,7 +1107,7 @@
       "title": "Product Management Intern (2027) - Amsterdam",
       "location": "Amsterdam, Netherlands",
       "country": "Netherlands",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133715002"
     },
@@ -1057,7 +1117,7 @@
       "title": "Product Management Intern (2027) - Belgrade",
       "location": "Belgrade, Serbia",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8863328002"
     },
@@ -1067,7 +1127,7 @@
       "title": "Product Management Intern (2027) - Berlin",
       "location": "Berlin, Germany",
       "country": "Germany",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8145776002"
     },
@@ -1077,7 +1137,7 @@
       "title": "Software Engineering Intern (2027)",
       "location": "Bellevue, Washington",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002"
     },
@@ -1087,7 +1147,7 @@
       "title": "Software Engineering Intern (2027 Start) - Aarhus",
       "location": "Aarhus, Denmark",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8133710002"
     },
@@ -1097,7 +1157,7 @@
       "title": "Software Engineering Intern (2027 Start) - Belgrade",
       "location": "Belgrade, Serbia",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7640764002"
     },
@@ -1107,7 +1167,7 @@
       "title": "Software Engineering Intern (2027 Start) - Berlin",
       "location": "Berlin, Germany",
       "country": "Germany",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=6866531002"
     },
@@ -1117,17 +1177,17 @@
       "title": "Software Engineering Intern (2027 Start) - London",
       "location": "London, United Kingdom",
       "country": "United Kingdom",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8847738002"
     },
     {
-      "id": "5e51c02ad4fc",
-      "company": "CYLNDR Studios",
-      "title": "Junior Developer Intern",
-      "location": "New York, NY",
+      "id": "448c06c1a898",
+      "company": "Colonist",
+      "title": "Product Developer Intern",
+      "location": "Remote</br>United States</br>Canada",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
     },
@@ -1137,19 +1197,9 @@
       "title": "Accounting Intern",
       "location": "Hybrid - New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8173991?gh_jid=8173991"
-    },
-    {
-      "id": "41ea07b8b31b",
-      "company": "Coinbase",
-      "title": "Associate Product Manager Intern",
-      "location": "Hybrid - San Francisco, CA",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://www.coinbase.com/careers/positions/8168322?gh_jid=8168322"
     },
     {
       "id": "d252e9c108dd",
@@ -1157,7 +1207,7 @@
       "title": "Forward Deployed Engineer Intern (HR Technology)",
       "location": "Hybrid - New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8175510?gh_jid=8175510"
     },
@@ -1167,7 +1217,7 @@
       "title": "Institutional Operations Intern",
       "location": "Hybrid - New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8175569?gh_jid=8175569"
     },
@@ -1177,7 +1227,7 @@
       "title": "Internal Audit Intern",
       "location": "Hybrid - New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8175432?gh_jid=8175432"
     },
@@ -1187,7 +1237,7 @@
       "title": "Machine Learning Engineer Intern",
       "location": "Hybrid - San Francisco, CA",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8175441?gh_jid=8175441"
     },
@@ -1197,19 +1247,9 @@
       "title": "Payment Risk Intern",
       "location": "Hybrid - New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8175447?gh_jid=8175447"
-    },
-    {
-      "id": "89182041c3a3",
-      "company": "Coinbase",
-      "title": "People Analytics Intern",
-      "location": "Hybrid - New York, NY",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://www.coinbase.com/careers/positions/8175517?gh_jid=8175517"
     },
     {
       "id": "d3455cb489ad",
@@ -1217,7 +1257,7 @@
       "title": "Policy Intern",
       "location": "Hybrid - New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8175556?gh_jid=8175556"
     },
@@ -1227,7 +1267,7 @@
       "title": "Sales Intern",
       "location": "Hybrid - New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8187551?gh_jid=8187551"
     },
@@ -1237,7 +1277,7 @@
       "title": "Security Engineer Intern",
       "location": "Hybrid - New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869"
     },
@@ -1247,7 +1287,7 @@
       "title": "Strategic Sourcing Intern",
       "location": "Hybrid - New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8376084?gh_jid=8376084"
     },
@@ -1257,29 +1297,389 @@
       "title": "Tax Information Reporting Intern",
       "location": "Hybrid - New York, NY",
       "country": "United States",
-      "date_found": "2026-12-23",
+      "date_found": "2026-12-24",
       "source": "Greenhouse",
       "url": "https://www.coinbase.com/careers/positions/8221241?gh_jid=8221241"
     },
     {
-      "id": "01de120a43c5",
-      "company": "Coinbase",
-      "title": "Tax Operations Intern",
-      "location": "Hybrid - New York, NY",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://www.coinbase.com/careers/positions/8175453?gh_jid=8175453"
-    },
-    {
-      "id": "32d2e337f099",
-      "company": "Coherent Corp.",
-      "title": "Supply Chain Data Management & APS Readiness Intern",
-      "location": "Santa Clara, CA",
-      "country": "United States",
-      "date_found": "2026-12-23",
+      "id": "7dff77e1ecc1",
+      "company": "Citco",
+      "title": "Software Engineer Intern",
+      "location": "Toronto, ON, Canada",
+      "country": "Canada",
+      "date_found": "2026-12-24",
       "source": "GitHub",
       "url": ""
+    },
+    {
+      "id": "b6acfce99973",
+      "company": "Cincinnati Financial",
+      "title": "Data Science Intern",
+      "location": "Fairfield, OH",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "4fb1c6fd408a",
+      "company": "Capula",
+      "title": "Trading and Research Intern",
+      "location": "New York, NY",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "56d187443842",
+      "company": "Capstone Research Corporation",
+      "title": "Software Engineer Intern",
+      "location": "Colorado Springs, CO",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "901964370d1f",
+      "company": "ByteDance",
+      "title": "Software Engineer Project Intern, AI Agent Security",
+      "location": "San Jose, CA",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "4203628dae78",
+      "company": "Blue Cross Blue Shield of Michigan",
+      "title": "Data Science / Biostatistician Intern",
+      "location": "Detroit, MI",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "82c5a73ee0e0",
+      "company": "Barnes & Thornburg",
+      "title": "Information Security Intern",
+      "location": "Indianapolis, IN",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "3adcd5c08476",
+      "company": "Austin Sensing Company",
+      "title": "Software Test Engineer Intern",
+      "location": "Austin, TX",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "5ec3db6995bb",
+      "company": "Asana",
+      "title": "Software Engineer Intern",
+      "location": "Reykjav\u00edk",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434"
+    },
+    {
+      "id": "576238825021",
+      "company": "Arup",
+      "title": "Geospatial Digital Consulting Intern",
+      "location": "New York, NY",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "82ffe88da9f0",
+      "company": "Airbnb",
+      "title": "Brand Marketing Intern, France",
+      "location": "Paris, France",
+      "country": "France",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/8376045?gh_jid=8376045"
+    },
+    {
+      "id": "d2626ceda00d",
+      "company": "Airbnb",
+      "title": "Communications Intern, France",
+      "location": "Paris, France",
+      "country": "France",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/8376005?gh_jid=8376005"
+    },
+    {
+      "id": "12fc656d0cb1",
+      "company": "Airbnb",
+      "title": "Data Science Intern, Guest & Host (PhD)",
+      "location": "San Francisco, CA",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
+    },
+    {
+      "id": "1d81af5a13f1",
+      "company": "Airbnb",
+      "title": "Legal Intern, General Counsel",
+      "location": "United States",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597"
+    },
+    {
+      "id": "76b090e06601",
+      "company": "Airbnb",
+      "title": "Legal Intern, Policy",
+      "location": "United States",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658"
+    },
+    {
+      "id": "78c30d0e043a",
+      "company": "Airbnb",
+      "title": "Legal Intern, Privacy",
+      "location": "United States",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495"
+    },
+    {
+      "id": "8a6f9f698b6c",
+      "company": "Airbnb",
+      "title": "Legal Intern, Tax",
+      "location": "United States",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382"
+    },
+    {
+      "id": "2429c1432091",
+      "company": "Airbnb",
+      "title": "Marketing & CRM Intern, Experiences",
+      "location": "Paris, France",
+      "country": "France",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/8376124?gh_jid=8376124"
+    },
+    {
+      "id": "b97608c5d8d0",
+      "company": "Airbnb",
+      "title": "Partnerships Enablement Intern",
+      "location": "Paris, France",
+      "country": "France",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/8406333?gh_jid=8406333"
+    },
+    {
+      "id": "89afb22ac742",
+      "company": "Airbnb",
+      "title": "Sales Development Intern, Services, France",
+      "location": "Paris, France",
+      "country": "France",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/8372325?gh_jid=8372325"
+    },
+    {
+      "id": "473fb88e947f",
+      "company": "Airbnb",
+      "title": "Sales Development Intern, Services, Italy",
+      "location": "Milan, Italy",
+      "country": "Italy",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://careers.airbnb.com/positions/8372095?gh_jid=8372095"
+    },
+    {
+      "id": "5e010b0b0d59",
+      "company": "Affirm",
+      "title": "IT Engineer Intern (Summer 2027), Early Career",
+      "location": "San Francisco, California, United States",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003"
+    },
+    {
+      "id": "454dded3e82d",
+      "company": "Affirm",
+      "title": "Software Engineer Intern (Summer 2027), Early Career",
+      "location": "San Francisco, California, United States",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "Greenhouse",
+      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003"
+    },
+    {
+      "id": "9a9deaec41d6",
+      "company": "Adobe",
+      "title": "GTM AI Engineer Intern",
+      "location": "San Jose, CA",
+      "country": "United States",
+      "date_found": "2026-12-24",
+      "source": "GitHub",
+      "url": ""
+    },
+    {
+      "id": "825311ff1c4a",
+      "company": "SPS Commerce",
+      "title": "Software Engineer Intern",
+      "location": "Minneapolis, MN",
+      "country": "United States",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1"
+    },
+    {
+      "id": "f5c1774a9857",
+      "company": "Qualcomm",
+      "title": "Voice and Music Hardware Intern",
+      "location": "Cambridge, UK",
+      "country": "United Kingdom",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://qualcomm.eightfold.ai/careers/job/446721846554"
+    },
+    {
+      "id": "db520fe745dc",
+      "company": "Pirelli",
+      "title": "Software Development Assistant Intern - Undergraduate Placement",
+      "location": "Carlisle, UK",
+      "country": "United Kingdom",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://jobs.pirelli.com/job/Carlisle-Software-Development-Assistant-(Undergraduate-Placement)-Carlisle,-UK/1458347933/?ats=successfactors"
+    },
+    {
+      "id": "6e967c068418",
+      "company": "Overview Energy",
+      "title": "Electrical Engineering Intern",
+      "location": "Ashburn, VA",
+      "country": "United States",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://jobs.ashbyhq.com/overviewenergy/fa1d2be7-8968-4ca1-b8da-84060fab8be0/application?embed=true"
+    },
+    {
+      "id": "0c65cb3f0604",
+      "company": "Overview Energy",
+      "title": "Embedded Systems Intern",
+      "location": "Ashburn, VA",
+      "country": "United States",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://jobs.ashbyhq.com/overviewenergy/c6f13e87-c70c-411d-9bd3-7d3484c56849/application?embed=true"
+    },
+    {
+      "id": "fb68e39b4168",
+      "company": "Neurocrine Biosciences",
+      "title": "Omnichannel Analytics Intern",
+      "location": "San Diego, CA",
+      "country": "United States",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego-One-Paseo/Omnichannel-Analytics-Intern_R7582"
+    },
+    {
+      "id": "92000d1b9f76",
+      "company": "Neurocrine Biosciences",
+      "title": "Clinical Solutions Data Engineering Intern",
+      "location": "San Diego, CA",
+      "country": "United States",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://neurocrine.wd5.myworkdayjobs.com/en-US/Neurocrinecareers/job/US-CA-San-Diego/Clinical-Solutions-Data-Engineering-Intern_R7597"
+    },
+    {
+      "id": "66907e67f5db",
+      "company": "Moss & Associates",
+      "title": "Data Analytics Intern",
+      "location": "Fort Lauderdale, FL",
+      "country": "United States",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://mosscm.wd1.myworkdayjobs.com/moss_careers/job/FORT-LAUDERDALE-FL/Data-Analytics-Spring-Internship_R-3305"
+    },
+    {
+      "id": "a4b01a76f00e",
+      "company": "LEGO",
+      "title": "Analytics Intern",
+      "location": "London, UK",
+      "country": "United Kingdom",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://lego.wd103.myworkdayjobs.com/LEGO_External/job/London/Analytics-Intern_0000040842"
+    },
+    {
+      "id": "644b31cd9354",
+      "company": "Kepler Communications",
+      "title": "Guidance, Navigation and Control Software Intern",
+      "location": "Toronto, ON, Canada",
+      "country": "Canada",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://jobs.lever.co/kepler/0cfe3ce0-5f42-4e77-9c3f-c51146628307/apply"
+    },
+    {
+      "id": "ab0ebf5db5c4",
+      "company": "Honda",
+      "title": "Information Technology/Data Analytics Co-op Intern",
+      "location": "Alpharetta, GA",
+      "country": "United States",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://careers.honda.com/us/en/job/13758"
+    },
+    {
+      "id": "bde3d26d15cb",
+      "company": "Evolve Technology",
+      "title": "Electrical Engineer Intern",
+      "location": "Waltham, MA",
+      "country": "United States",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://apply.workable.com/evolv-technology/j/0419C27B80/apply"
+    },
+    {
+      "id": "28b6d2e16aeb",
+      "company": "Evolve Technology",
+      "title": "Machine Learning Engineer Intern - Edge AI & Model Optimization",
+      "location": "Waltham, MA",
+      "country": "United States",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://apply.workable.com/evolv-technology/j/46D1F60503/apply"
+    },
+    {
+      "id": "c16211366b93",
+      "company": "CTP",
+      "title": "Analytics Intern",
+      "location": "United States",
+      "country": "United States",
+      "date_found": "2026-12-23",
+      "source": "Simplify",
+      "url": "https://ctpboston.applytojob.com/apply/twxpAsC0k3/Analytics-Intern"
     },
     {
       "id": "e24b325d3540",
@@ -1292,204 +1692,34 @@
       "url": "https://fa-ewgu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/39746"
     },
     {
-      "id": "1312b7585078",
-      "company": "Bosch",
-      "title": "Software Engineer Intern, Agentic AI Platform",
-      "location": "Sunnyvale, CA",
+      "id": "f1afe967cb95",
+      "company": "Booz Allen",
+      "title": "Hardware Test Engineer Intern",
+      "location": "Rome, NY",
       "country": "United States",
       "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
+      "source": "Simplify",
+      "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/Rome-NY/Hardware-Test-Engineer-Intern_R0255869"
     },
     {
-      "id": "4235c022fdec",
-      "company": "Atlas Copco Group",
-      "title": "Business Intelligence Intern",
-      "location": "Rock Hill, SC",
+      "id": "159e4fd9a4c8",
+      "company": "Analog Devices",
+      "title": "AI and Agentic Engineering Intern",
+      "location": "San Jose, CA",
       "country": "United States",
       "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
+      "source": "Simplify",
+      "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/US-CA-San-Jose-Rio-Robles/AI-and-Agentic-Engineering-Intern--PhD-_R2610126"
     },
     {
-      "id": "9151191bcb5a",
-      "company": "Atlas Copco Group",
-      "title": "Applications Engineer Intern, AI",
-      "location": "Houston, TX",
+      "id": "11a6e24e4d6f",
+      "company": "Adobe",
+      "title": "GTM AI Product Management Intern",
+      "location": "San Jose, CA",
       "country": "United States",
       "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "5ec3db6995bb",
-      "company": "Asana",
-      "title": "Software Engineer Intern",
-      "location": "Reykjav\u00edk",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://www.asana.com/jobs/apply/8443434?gh_jid=8443434"
-    },
-    {
-      "id": "4e3276a0c832",
-      "company": "Amentum",
-      "title": "Software Engineer Intern \ud83c\uddfa\ud83c\uddf8",
-      "location": "Huntsville, AL",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "31f822bc440d",
-      "company": "Amazon",
-      "title": "Software Engineer Intern",
-      "location": "San Francisco, CA",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
-    },
-    {
-      "id": "82ffe88da9f0",
-      "company": "Airbnb",
-      "title": "Brand Marketing Intern, France",
-      "location": "Paris, France",
-      "country": "France",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://careers.airbnb.com/positions/8376045?gh_jid=8376045"
-    },
-    {
-      "id": "d2626ceda00d",
-      "company": "Airbnb",
-      "title": "Communications Intern, France",
-      "location": "Paris, France",
-      "country": "France",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://careers.airbnb.com/positions/8376005?gh_jid=8376005"
-    },
-    {
-      "id": "12fc656d0cb1",
-      "company": "Airbnb",
-      "title": "Data Science Intern, Guest & Host (PhD)",
-      "location": "San Francisco, CA",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://careers.airbnb.com/positions/8506861?gh_jid=8506861"
-    },
-    {
-      "id": "1d81af5a13f1",
-      "company": "Airbnb",
-      "title": "Legal Intern, General Counsel",
-      "location": "United States",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://careers.airbnb.com/positions/8431597?gh_jid=8431597"
-    },
-    {
-      "id": "76b090e06601",
-      "company": "Airbnb",
-      "title": "Legal Intern, Policy",
-      "location": "United States",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://careers.airbnb.com/positions/8501658?gh_jid=8501658"
-    },
-    {
-      "id": "78c30d0e043a",
-      "company": "Airbnb",
-      "title": "Legal Intern, Privacy",
-      "location": "United States",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://careers.airbnb.com/positions/8431495?gh_jid=8431495"
-    },
-    {
-      "id": "8a6f9f698b6c",
-      "company": "Airbnb",
-      "title": "Legal Intern, Tax",
-      "location": "United States",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://careers.airbnb.com/positions/8360382?gh_jid=8360382"
-    },
-    {
-      "id": "2429c1432091",
-      "company": "Airbnb",
-      "title": "Marketing & CRM Intern, Experiences",
-      "location": "Paris, France",
-      "country": "France",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://careers.airbnb.com/positions/8376124?gh_jid=8376124"
-    },
-    {
-      "id": "b97608c5d8d0",
-      "company": "Airbnb",
-      "title": "Partnerships Enablement Intern",
-      "location": "Paris, France",
-      "country": "France",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://careers.airbnb.com/positions/8406333?gh_jid=8406333"
-    },
-    {
-      "id": "89afb22ac742",
-      "company": "Airbnb",
-      "title": "Sales Development Intern, Services, France",
-      "location": "Paris, France",
-      "country": "France",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://careers.airbnb.com/positions/8372325?gh_jid=8372325"
-    },
-    {
-      "id": "473fb88e947f",
-      "company": "Airbnb",
-      "title": "Sales Development Intern, Services, Italy",
-      "location": "Milan, Italy",
-      "country": "Italy",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://careers.airbnb.com/positions/8372095?gh_jid=8372095"
-    },
-    {
-      "id": "5e010b0b0d59",
-      "company": "Affirm",
-      "title": "IT Engineer Intern (Summer 2027), Early Career",
-      "location": "San Francisco, California, United States",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011375003"
-    },
-    {
-      "id": "454dded3e82d",
-      "company": "Affirm",
-      "title": "Software Engineer Intern (Summer 2027), Early Career",
-      "location": "San Francisco, California, United States",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "Greenhouse",
-      "url": "https://job-boards.greenhouse.io/affirm/jobs/8011590003"
-    },
-    {
-      "id": "6f0f4fd1f6b3",
-      "company": "AeroVironment",
-      "title": "Software Engineering Intern, Underwater Robotics \ud83c\uddfa\ud83c\uddf8",
-      "location": "Pottstown, PA",
-      "country": "United States",
-      "date_found": "2026-12-23",
-      "source": "GitHub",
-      "url": ""
+      "source": "Simplify",
+      "url": "https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Product-Management-Intern_R173510"
     },
     {
       "id": "edd483e9540b",
@@ -1542,6 +1772,16 @@
       "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002"
     },
     {
+      "id": "05005c562ddf",
+      "company": "Synopsys",
+      "title": "AI Intern",
+      "location": "Sunnyvale, CA",
+      "country": "United States",
+      "date_found": "2026-12-22",
+      "source": "Simplify",
+      "url": "https://synopsys.avature.net/careers/JobDetail/20168"
+    },
+    {
       "id": "2c5646ea0349",
       "company": "Synopsys",
       "title": "Agentic AI for Digital Implementation Intern",
@@ -1550,6 +1790,16 @@
       "date_found": "2026-12-22",
       "source": "Simplify",
       "url": "https://synopsys.avature.net/careers/JobDetail/20153"
+    },
+    {
+      "id": "19f962e9e739",
+      "company": "Sierra Nevada Corporation",
+      "title": "AI Intern",
+      "location": "Lone Tree, CO",
+      "country": "United States",
+      "date_found": "2026-12-22",
+      "source": "Simplify",
+      "url": "https://snc.wd1.myworkdayjobs.com/snc_external_career_site/job/Lone-Tree-CO/AI-Intern--Summer-2027-_R0031254"
     },
     {
       "id": "b4acb00b3776",
@@ -1692,26 +1942,6 @@
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675"
     },
     {
-      "id": "a92f854000a8",
-      "company": "Leidos",
-      "title": "AI/Automation Development Intern - Assessment & Authorization",
-      "location": "Remote in USA",
-      "country": "United States",
-      "date_found": "2026-12-22",
-      "source": "Simplify",
-      "url": "https://leidos.wd5.myworkdayjobs.com/External/job/6314-RemoteTeleworker-US/AI-Automation-Development-Intern---Assessment---Authorization_R-00199781"
-    },
-    {
-      "id": "f3a10c2adc11",
-      "company": "Kepler Communications",
-      "title": "Embedded Software Engineer Intern",
-      "location": "Toronto, ON, Canada",
-      "country": "Canada",
-      "date_found": "2026-12-22",
-      "source": "Simplify",
-      "url": "https://jobs.lever.co/kepler/a21a7ac3-806d-43c8-9429-e88b4bdeb4e7/apply"
-    },
-    {
       "id": "8df9cb74f037",
       "company": "Intuitive Surgical",
       "title": "Computer Vision Software Engineer Intern",
@@ -1732,6 +1962,16 @@
       "url": "https://apply.workable.com/infleqtion/j/EB77DE8198/apply"
     },
     {
+      "id": "bcace173cf7e",
+      "company": "Illinois Tool Works",
+      "title": "Software Development Intern",
+      "location": "Florida",
+      "country": "United States",
+      "date_found": "2026-12-22",
+      "source": "Simplify",
+      "url": "https://careers.itw.com/global/en/job/JR11781"
+    },
+    {
       "id": "45c74d2d757a",
       "company": "Genentech",
       "title": "Bioanalytical Sciences Intern - RBIO Project Management & AI Operations",
@@ -1740,16 +1980,6 @@
       "date_found": "2026-12-22",
       "source": "Simplify",
       "url": "https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---BioAnalytical-Sciences---RBIO-Project-Management---AI-Operations_202612-132140-1"
-    },
-    {
-      "id": "4083f0bfebd9",
-      "company": "Faith Technologies",
-      "title": "Data Engineering Intern",
-      "location": "Menasha, WI",
-      "country": "United States",
-      "date_found": "2026-12-22",
-      "source": "Simplify",
-      "url": "https://faithtechnologies.wd1.myworkdayjobs.com/fti/job/WI---Menasha/Data-Engineering-Internships--Summer-2027_R13513"
     },
     {
       "id": "47078d5d47d9",
@@ -1872,16 +2102,6 @@
       "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-Product-Manager--AI-Consumer-Services-Internship_REQ385137"
     },
     {
-      "id": "480f175f21a6",
-      "company": "Synopsys",
-      "title": "AI for Power and Ground Design Intern",
-      "location": "Sunnyvale, CA",
-      "country": "United States",
-      "date_found": "2026-12-21",
-      "source": "Simplify",
-      "url": "https://synopsys.avature.net/careers/JobDetail/20154"
-    },
-    {
       "id": "f962504f4bfd",
       "company": "State Street",
       "title": "Software Engineer/AI Engineering Technology Intern",
@@ -1922,6 +2142,16 @@
       "url": "https://jobs.paccar.com/job/Bellevue-Pricing-&-Sales-Analytics-Intern-Summer-2027-WA-98004/1468318033/?ats=successfactors"
     },
     {
+      "id": "c626552e90ab",
+      "company": "NVIDIA",
+      "title": "Treasury Accounting AI Solution Engineer Intern",
+      "location": "Santa Clara, CA",
+      "country": "United States",
+      "date_found": "2026-12-21",
+      "source": "Simplify",
+      "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589"
+    },
+    {
       "id": "a028d0e2851e",
       "company": "Nissan",
       "title": "Customer Loyalty Data Analytics Intern",
@@ -1930,16 +2160,6 @@
       "date_found": "2026-12-21",
       "source": "Simplify",
       "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/Customer-Loyalty-Data-Analytics-Intern---Franklin--TN---Summer-2027_R00217433"
-    },
-    {
-      "id": "3805bf31de0d",
-      "company": "New Western Acquisitions",
-      "title": "Software Development Intern",
-      "location": "Irving, TX",
-      "country": "United States",
-      "date_found": "2026-12-21",
-      "source": "Simplify",
-      "url": "https://jobs.lever.co/newwesterncorporate/541870bd-a966-4a49-84cb-b9302f2358b0/apply"
     },
     {
       "id": "d8acfde69b49",
@@ -2042,16 +2262,6 @@
       "url": "https://insulet.wd5.myworkdayjobs.com/insuletcareers/job/US---Massachusetts/Intern--Product-Analytics--June-August-2027--Hybrid-_REQ-2026-18171"
     },
     {
-      "id": "322f6049a68b",
-      "company": "Henry Ford Health",
-      "title": "College Intern Data Analytics",
-      "location": "Troy, MI",
-      "country": "United States",
-      "date_found": "2026-12-21",
-      "source": "Simplify",
-      "url": "https://jobs.smartrecruiters.com/HenryFordHealth1/3743990017565686"
-    },
-    {
       "id": "d602cd918b96",
       "company": "General Dynamics Information Technology",
       "title": "Data Analytics Associate Intern",
@@ -2142,16 +2352,6 @@
       "url": "https://bah.wd1.myworkdayjobs.com/bah_jobs/job/McLean-VA/Software-Engineer-Intern_R0255712"
     },
     {
-      "id": "12a06c789635",
-      "company": "Bessemer Trust",
-      "title": "Software Engineer Intern",
-      "location": "Woodbridge Township, NJ",
-      "country": "United States",
-      "date_found": "2026-12-21",
-      "source": "Simplify",
-      "url": "https://myjobs.adp.com/bessemer/job/5001244571500"
-    },
-    {
       "id": "7319c3233744",
       "company": "Baxter International",
       "title": "Embedded Software Intern - R&D",
@@ -2240,16 +2440,6 @@
       "date_found": "2026-12-19",
       "source": "Simplify",
       "url": "https://jobs.lever.co/exowatt/dd76f84c-43c2-457b-b0ed-71ca14481d3e/apply"
-    },
-    {
-      "id": "b43925784061",
-      "company": "Tokio Marine North America Services",
-      "title": "Software Engineer Intern - Application Development",
-      "location": "Bala Cynwyd, PA",
-      "country": "United States",
-      "date_found": "2026-12-18",
-      "source": "Simplify",
-      "url": "https://tmnas.wd5.myworkdayjobs.com/externalcareerstmnas/job/Bala-Cynwyd-PA/SW_10001236"
     },
     {
       "id": "e7355d7a191a",
@@ -2380,16 +2570,6 @@
       "date_found": "2026-12-18",
       "source": "Simplify",
       "url": "https://jobs.jobvite.com/prosperglobal/job/ojieBfwa?nl=1&nl=1&fr=false"
-    },
-    {
-      "id": "9fb28be389d8",
-      "company": "Proofpoint",
-      "title": "AI Engineer Intern",
-      "location": "Washington",
-      "country": "United States",
-      "date_found": "2026-12-18",
-      "source": "Simplify",
-      "url": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/California/AI-Engineer-Intern-Role_R15172-1"
     },
     {
       "id": "672557357a0a",
@@ -3292,26 +3472,6 @@
       "url": "https://job-boards.greenhouse.io/terrapowerllc/jobs/4557005009"
     },
     {
-      "id": "95f756debfee",
-      "company": "T-Mobile",
-      "title": "AI Engineering Intern",
-      "location": "Overland Park, KS",
-      "country": "United States",
-      "date_found": "2026-12-16",
-      "source": "Simplify",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419"
-    },
-    {
-      "id": "2318d305a387",
-      "company": "T-Mobile",
-      "title": "AI Product Innovation Intern",
-      "location": "Bellevue, WA",
-      "country": "United States",
-      "date_found": "2026-12-16",
-      "source": "Simplify",
-      "url": "https://tmobile.wd1.myworkdayjobs.com/External/job/Bellevue-Washington/Summer-2027-AI-Product-Innovation-Internship_REQ385135"
-    },
-    {
       "id": "90da4d46a4dc",
       "company": "Synopsys",
       "title": "AI Engineering Intern",
@@ -3410,16 +3570,6 @@
       "date_found": "2026-12-16",
       "source": "Simplify",
       "url": "https://job-boards.greenhouse.io/planetlabs/jobs/8458657"
-    },
-    {
-      "id": "41f6da14e643",
-      "company": "Panasonic Holdings",
-      "title": "Data Analytics and AI Intern - Cloud Applications",
-      "location": "Newark, NJ",
-      "country": "United States",
-      "date_found": "2026-12-16",
-      "source": "Simplify",
-      "url": "https://careers.na.panasonic.com/jobs/56831?icims=1&lang=en-us"
     },
     {
       "id": "37322c2948e0",
@@ -3552,26 +3702,6 @@
       "url": "https://job-boards.greenhouse.io/figureai/jobs/4736969006"
     },
     {
-      "id": "eee3523553d1",
-      "company": "CrowdStrike",
-      "title": "Marketing and Analytics Launch Intern",
-      "location": "Redmond, WA",
-      "country": "United States",
-      "date_found": "2026-12-16",
-      "source": "Simplify",
-      "url": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Marketing-and-Analytics-Launch-Intern_R30600"
-    },
-    {
-      "id": "221b25f13a6e",
-      "company": "Crane Co.",
-      "title": "Test Engineer Intern - Electrical Test",
-      "location": "Burbank, CA",
-      "country": "United States",
-      "date_found": "2026-12-16",
-      "source": "Simplify",
-      "url": "https://cranecompany.wd5.myworkdayjobs.com/Careers/job/Burbank-California/Test-Engineering-Intern--Electrical-Test-_JR103012"
-    },
-    {
       "id": "7af9ba1d3d02",
       "company": "Copart",
       "title": "AI Engineer Intern",
@@ -3620,16 +3750,6 @@
       "date_found": "2026-12-16",
       "source": "Simplify",
       "url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0/application?embed=true"
-    },
-    {
-      "id": "43c3ecf8b1aa",
-      "company": "Cencora",
-      "title": "IT Software Development Intern",
-      "location": "Conshohocken, PA",
-      "country": "United States",
-      "date_found": "2026-12-16",
-      "source": "Simplify",
-      "url": "https://myhrabc.wd5.myworkdayjobs.com/Global/job/Conshohocken-PA/IT-Software-Development-Intern_R2614039"
     },
     {
       "id": "4d14ebae8eae",
@@ -3710,16 +3830,6 @@
       "date_found": "2026-12-15",
       "source": "Simplify",
       "url": "https://vantagemedtech.applytojob.com/apply/P4u3hPOC6h/Medical-Device-Electrical-Engineer-Intern-Summer-2027-KS"
-    },
-    {
-      "id": "2d09f6fc351b",
-      "company": "University of Arkansas",
-      "title": "Student Cloud Data Integration and Infrastructure Analytics Intern",
-      "location": "Fayetteville, AR",
-      "country": "United States",
-      "date_found": "2026-12-15",
-      "source": "Simplify",
-      "url": "https://uasys.wd5.myworkdayjobs.com/uasys/job/Fayetteville-AR/Student-Cloud-Data-Integration-and-Infrastructure-Analytics---Hourly_R0094768-1"
     },
     {
       "id": "ed36f82c8dc8",
@@ -3860,16 +3970,6 @@
       "date_found": "2026-12-15",
       "source": "Simplify",
       "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Applied-Physics-ML-Research-Intern---Summer-2027_JR2031239"
-    },
-    {
-      "id": "f20de6543f99",
-      "company": "Motorola Solutions",
-      "title": "Software Developer Intern",
-      "location": "Utah",
-      "country": "United States",
-      "date_found": "2026-12-15",
-      "source": "Simplify",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446"
     },
     {
       "id": "876cc2f90c47",
@@ -4360,26 +4460,6 @@
       "date_found": "2026-12-14",
       "source": "Simplify",
       "url": "https://pfizer.wd1.myworkdayjobs.com/en-US/PfizerCareers/job/United-Kingdom---Walton-Oaks/Optimization--Analytics---Recruitment-Solutions-Undergraduate---Data-Analytics_4969192"
-    },
-    {
-      "id": "54f6b87a0b60",
-      "company": "Panasonic Holdings",
-      "title": "Data Analytics Intern",
-      "location": "Newark, NJ",
-      "country": "United States",
-      "date_found": "2026-12-14",
-      "source": "Simplify",
-      "url": "https://careers.na.panasonic.com/jobs/56139?icims=1&lang=en-us"
-    },
-    {
-      "id": "2b72cb68f0e5",
-      "company": "Panasonic Holdings",
-      "title": "Legal Technology & AI Intern",
-      "location": "New Jersey",
-      "country": "United States",
-      "date_found": "2026-12-14",
-      "source": "Simplify",
-      "url": "https://careers.na.panasonic.com/jobs/56136?icims=1&lang=en-us"
     },
     {
       "id": "8b3e1156859d",
@@ -4972,16 +5052,6 @@
       "url": "https://www.metacareers.com/jobs/1129574636745960"
     },
     {
-      "id": "55040b2db842",
-      "company": "Mastercard",
-      "title": "Software Engineer Intern",
-      "location": "Toronto, ON, Canada",
-      "country": "Canada",
-      "date_found": "2026-12-11",
-      "source": "Simplify",
-      "url": "https://mastercard.wd1.myworkdayjobs.com/Campus/job/Toronto-Canada/Software-Engineer-Intern--Summer-2027---Toronto--Canada_R-287619"
-    },
-    {
       "id": "c85801ae64ce",
       "company": "Lucid Motors",
       "title": "ADAS Product Benchmarking & Analytics Intern",
@@ -5392,16 +5462,6 @@
       "url": "https://careers-americas.hyundai.com/hatci/job/Superior-Charter-Township-ADAS-Perception-&-ML-Engineering-Intern-(Internship-Summer-2027)-MI-48198/1457639300/?ats=successfactors"
     },
     {
-      "id": "367aa4a13fe2",
-      "company": "Hitachi",
-      "title": "Software Analyst Intern",
-      "location": "Toronto, ON, Canada",
-      "country": "Canada",
-      "date_found": "2026-12-10",
-      "source": "Simplify",
-      "url": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/Software-Analyst-Intern--Winter-2027--8months-_R0153861"
-    },
-    {
       "id": "1a1fa7fdedd5",
       "company": "Genentech",
       "title": "Clinical AI Intern - AI for Biology & Translation - AIBT",
@@ -5610,6 +5670,16 @@
       "date_found": "2026-12-09",
       "source": "Simplify",
       "url": "https://careers.rivian.com/jobs/40046?icims=1&lang=en-us"
+    },
+    {
+      "id": "f24605aa9511",
+      "company": "Post Holdings",
+      "title": "Applied Analytics Intern",
+      "location": "St. Louis, MO",
+      "country": "United States",
+      "date_found": "2026-12-09",
+      "source": "Simplify",
+      "url": "https://jobs.postholdings.com/jobs/39005?icims=1&lang=en-us"
     },
     {
       "id": "78e95e881ac0",
@@ -5852,16 +5922,6 @@
       "url": "https://baird.wd1.myworkdayjobs.com/careers/job/WI-Milwaukee/Internship---Finance-Data---Analytics--Year-Roud--Immediate-Start-_R20261394-2"
     },
     {
-      "id": "e8fc8511495f",
-      "company": "AstraZeneca",
-      "title": "Research Assistant Intern - AI Drug Discovery in Preclinical Hematology",
-      "location": "Cambridge, MA",
-      "country": "United States",
-      "date_found": "2026-12-09",
-      "source": "Simplify",
-      "url": "https://astrazeneca.wd3.myworkdayjobs.com/en-US/Careers/job/US---Cambridge-Kendall-SQ---MA/Summer-2027-Research-Assistant---AI-Drug-Discovery-in-Preclinical-Hematology_R-266232"
-    },
-    {
       "id": "70aa0c93da9f",
       "company": "Aptima",
       "title": "Software Engineer Intern",
@@ -6032,16 +6092,6 @@
       "url": "https://careers.noblis.org/jobs/29435?icims=1&lang=en-us"
     },
     {
-      "id": "0bb376ea27ca",
-      "company": "National Life",
-      "title": "Data Science Intern - Summer 2027",
-      "location": "Montpelier, VT",
-      "country": "United States",
-      "date_found": "2026-12-08",
-      "source": "Simplify",
-      "url": "https://job-boards.greenhouse.io/nationallifeinsurancecompany/jobs/4489020009"
-    },
-    {
       "id": "bf0f1c54f35d",
       "company": "Marmon Holdings",
       "title": "AI Development Intern - Data Services",
@@ -6180,6 +6230,16 @@
       "date_found": "2026-12-08",
       "source": "Simplify",
       "url": "https://recruiting.ultipro.com/ban1010/JobBoard/e9066a66-c3b9-e25c-d036-116705c05e46/OpportunityDetail?opportunityId=5f0a5a1f-1f1a-4477-be49-3b96520736f2"
+    },
+    {
+      "id": "9e67207f7c8f",
+      "company": "Abridge",
+      "title": "Research Scientist Intern",
+      "location": "NYC",
+      "country": "United States",
+      "date_found": "2026-12-08",
+      "source": "Simplify",
+      "url": "https://jobs.ashbyhq.com/abridge/6c83323b-1d45-4da2-aa14-962dfaab5ce6/application?embed=true"
     },
     {
       "id": "8c14e51d6f3f",
@@ -6450,16 +6510,6 @@
       "date_found": "2026-12-07",
       "source": "Simplify",
       "url": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/bms/job/Cambridge-Crossing---MA---US/Spatial-Omics-Data-Platform---AI-Agents-Intern_R1609335"
-    },
-    {
-      "id": "6eaed1540b38",
-      "company": "Austin Sensing Company",
-      "title": "Electrical Engineer Intern",
-      "location": "Austin, TX",
-      "country": "United States",
-      "date_found": "2026-12-07",
-      "source": "Simplify",
-      "url": "https://jobs.ashbyhq.com/austinsensing/b0945ce8-1064-40c1-9715-2ea9cee12e4f/application?embed=true"
     },
     {
       "id": "185a4d828045",
@@ -7552,16 +7602,6 @@
       "url": "https://simonsfoundation.wd1.myworkdayjobs.com/en-US/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210"
     },
     {
-      "id": "71ad3ee1e72c",
-      "company": "SharkNinja",
-      "title": "HR Operations & AI Intern",
-      "location": "Needham, MA",
-      "country": "United States",
-      "date_found": "2026-12-01",
-      "source": "Simplify",
-      "url": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4731594006"
-    },
-    {
       "id": "dd9f5b613f01",
       "company": "SharkNinja",
       "title": "Applied AI and Analytics Intern",
@@ -7752,16 +7792,6 @@
       "url": "https://jobs.dayforcehcm.com/en-US/ibgllc/CANDIDATEPORTAL/jobs/2977"
     },
     {
-      "id": "5f785686ae08",
-      "company": "Grand Canyon Education",
-      "title": "K12 Educational Development Intern - Data Analytics Student Worker",
-      "location": "Phoenix, AZ",
-      "country": "United States",
-      "date_found": "2026-12-01",
-      "source": "Simplify",
-      "url": "https://gcu.wd1.myworkdayjobs.com/GCEC/job/AZ-Phoenix/K12-Educational-Development---Data-Analytics-Student-Worker--NFWS-_R000069921-1"
-    },
-    {
       "id": "3446a71aac57",
       "company": "Formlabs",
       "title": "Business Systems Engineer Intern",
@@ -7890,16 +7920,6 @@
       "date_found": "2026-12-01",
       "source": "Simplify",
       "url": "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship-Firmware-Engineer_J-00357390"
-    },
-    {
-      "id": "494078227976",
-      "company": "Apple",
-      "title": "Machine Learning Research Intern - Science of Training",
-      "location": "Cambridge, UK",
-      "country": "United Kingdom",
-      "date_found": "2026-12-01",
-      "source": "Simplify",
-      "url": "https://jobs.apple.com/en-us/details/200697050"
     },
     {
       "id": "b9150b6c83b7",
@@ -8260,16 +8280,6 @@
       "date_found": "2026-11-30",
       "source": "Simplify",
       "url": "https://amazon.jobs/en/jobs/10617199/software-dev-engineer-intern"
-    },
-    {
-      "id": "909e4fcdceac",
-      "company": "Micron Technology",
-      "title": "Product Development AI Intern",
-      "location": "Boise, ID",
-      "country": "United States",
-      "date_found": "2026-11-29",
-      "source": "Simplify",
-      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Boise-ID---Main-Site/Intern---Product-Development-AI_JR116871"
     },
     {
       "id": "f86314cadfb4",
@@ -8720,16 +8730,6 @@
       "date_found": "2026-11-24",
       "source": "Simplify",
       "url": "https://www.metacareers.com/jobs/1165674205921515"
-    },
-    {
-      "id": "2a96e39a495e",
-      "company": "Interdigital",
-      "title": "Ph.D. Intern - Wireless - AI/ML",
-      "location": "Melville, NY",
-      "country": "United States",
-      "date_found": "2026-11-24",
-      "source": "Simplify",
-      "url": "https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/Conshohocken-PA/PhD-Intern--Wireless---AI-ML-_REQ26-1174"
     },
     {
       "id": "f6a37d33078f",
@@ -9322,16 +9322,6 @@
       "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154"
     },
     {
-      "id": "98583a6eebff",
-      "company": "Qualcomm",
-      "title": "Software Systems Engineer Intern - Systems Engineering Team - Data Center Group",
-      "location": "Cambridge, UK",
-      "country": "United Kingdom",
-      "date_found": "2026-11-20",
-      "source": "Simplify",
-      "url": "https://qualcomm.eightfold.ai/careers/job/446722247294"
-    },
-    {
       "id": "32b73dc3387c",
       "company": "Plains All American Pipeline",
       "title": "Operations Management System Intern - Digital & AI Innovation",
@@ -9810,16 +9800,6 @@
       "date_found": "2026-11-19",
       "source": "Simplify",
       "url": "https://ptc.wd1.myworkdayjobs.com/ptc/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015"
-    },
-    {
-      "id": "f0316e0f248c",
-      "company": "Motorola Solutions",
-      "title": "Electrical Engineer Intern",
-      "location": "Plantation, FL",
-      "country": "United States",
-      "date_found": "2026-11-19",
-      "source": "Simplify",
-      "url": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Electrical-Engineering-Intern-Summer-2027_R70793-1"
     },
     {
       "id": "7d62f7893d09",
@@ -10982,16 +10962,6 @@
       "url": "https://jobs.smartrecruiters.com/BoschGroup/744000161339309"
     },
     {
-      "id": "24d17d44472d",
-      "company": "North Atlantic Industries",
-      "title": "Embedded Software Engineer Intern",
-      "location": "Bohemia, NY",
-      "country": "United States",
-      "date_found": "2026-11-12",
-      "source": "Simplify",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4663112"
-    },
-    {
       "id": "aea04432b02a",
       "company": "NCR Atleos",
       "title": "Data Analytics Intern - Media Handling",
@@ -11030,16 +11000,6 @@
       "date_found": "2026-11-12",
       "source": "Simplify",
       "url": "https://www.metacareers.com/jobs/1382697917119311"
-    },
-    {
-      "id": "a36943cc2eea",
-      "company": "Lightmatter",
-      "title": "Data & AI Platform Intern",
-      "location": "Boston, MA",
-      "country": "United States",
-      "date_found": "2026-11-12",
-      "source": "Simplify",
-      "url": "https://boards.greenhouse.io/lightmatter/jobs/5474807008"
     },
     {
       "id": "577a1df12f9e",
@@ -12382,16 +12342,6 @@
       "url": "https://www.metacareers.com/jobs/2439439363131036"
     },
     {
-      "id": "4f9a61d4c062",
-      "company": "Meta",
-      "title": "Research Scientist Intern - Generative AI & Computational Photography",
-      "location": "Cambridge, MA",
-      "country": "United States",
-      "date_found": "2026-11-05",
-      "source": "Simplify",
-      "url": "https://www.metacareers.com/jobs/2572072169967580"
-    },
-    {
       "id": "4ec598c66f8e",
       "company": "Meta",
       "title": "Research Scientist Intern - Generative AI",
@@ -12690,16 +12640,6 @@
       "date_found": "2026-11-03",
       "source": "Simplify",
       "url": "https://www.metacareers.com/jobs/1125383989877928"
-    },
-    {
-      "id": "ca14eff08de4",
-      "company": "Meta",
-      "title": "Research Scientist Intern - GenAI Safety",
-      "location": "SF",
-      "country": "United States",
-      "date_found": "2026-11-03",
-      "source": "Simplify",
-      "url": "https://www.metacareers.com/jobs/993713283787464"
     },
     {
       "id": "af6ab6f4b1af",
@@ -13002,16 +12942,6 @@
       "url": "https://jobs.lever.co/stradaeducation/d8109e92-5156-48e2-879f-c9ea299e971b/apply"
     },
     {
-      "id": "6b60ddec0731",
-      "company": "Sophinea",
-      "title": "Mobile App Developer Intern",
-      "location": "Manassas, VA",
-      "country": "United States",
-      "date_found": "2026-10-30",
-      "source": "Simplify",
-      "url": "https://apply.workable.com/sophinea/j/B392177653/apply"
-    },
-    {
       "id": "fb096886489b",
       "company": "Qualcomm",
       "title": "Camera HW ASIC Verification Intern",
@@ -13090,16 +13020,6 @@
       "date_found": "2026-10-30",
       "source": "Simplify",
       "url": "https://gevernova.wd5.myworkdayjobs.com/vernova_externalsite/job/Software-Engineering-Intern_R5057006-2"
-    },
-    {
-      "id": "eb08ef63bb2d",
-      "company": "Elucid",
-      "title": "Software Engineer Intern",
-      "location": "Boston, MA",
-      "country": "United States",
-      "date_found": "2026-10-30",
-      "source": "Simplify",
-      "url": "https://elucid.applytojob.com/apply/6VSEqF73l9/Software-Engineering-Intern-Spring-2027"
     },
     {
       "id": "1a6cbcad7f6e",
@@ -13822,16 +13742,6 @@
       "url": "https://www.metacareers.com/jobs/3265378000517806"
     },
     {
-      "id": "908fc4a4ca55",
-      "company": "Meta",
-      "title": "Research Scientist Intern - Audio AI",
-      "location": "Menlo Park, CA",
-      "country": "United States",
-      "date_found": "2026-10-26",
-      "source": "Simplify",
-      "url": "https://www.metacareers.com/jobs/1160814043168431"
-    },
-    {
       "id": "0cb062c5d687",
       "company": "JP Morgan Chase",
       "title": "Quant AI Associate Intern",
@@ -14402,16 +14312,6 @@
       "url": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd/application?embed=true"
     },
     {
-      "id": "06b6df0dac8f",
-      "company": "Qualcomm",
-      "title": "Applied AI Engineering Intern - Hardware Systems",
-      "location": "Vancouver, BC, Canada",
-      "country": "Canada",
-      "date_found": "2026-10-22",
-      "source": "Simplify",
-      "url": "https://qualcomm.eightfold.ai/careers/job/446721678733"
-    },
-    {
       "id": "51198d20dea1",
       "company": "Palantir",
       "title": "Forward Deployed Software Engineer Intern - Warp Speed",
@@ -14962,6 +14862,26 @@
       "url": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Software-Tools-Engineering-Intern_R267128"
     },
     {
+      "id": "4e5f54c7c382",
+      "company": "AeroVironment",
+      "title": "Machine Learning Intern",
+      "location": "Centreville, VA",
+      "country": "United States",
+      "date_found": "2026-10-20",
+      "source": "Simplify",
+      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Centreville-VA/Machine-Learning-Engineering-Intern_8941"
+    },
+    {
+      "id": "7b27637861ea",
+      "company": "AeroVironment",
+      "title": "Electrical Engineer Intern",
+      "location": "San Diego, CA",
+      "country": "United States",
+      "date_found": "2026-10-20",
+      "source": "Simplify",
+      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/San-Diego-CA/Electrical-Engineering-Intern_9143"
+    },
+    {
       "id": "6cfc2e61e71b",
       "company": "Waymo",
       "title": "Machine Learning Intern - Simulation & Closed-Loop Training",
@@ -15132,16 +15052,6 @@
       "url": "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Roseville-California-United-States-of-America/Hardware-Engineering-Design-Intern_1214168"
     },
     {
-      "id": "12177a97b866",
-      "company": "Heron Power",
-      "title": "Firmware Engineer Intern",
-      "location": "Scotts Valley, CA",
-      "country": "United States",
-      "date_found": "2026-10-19",
-      "source": "Simplify",
-      "url": "http://jobs.ashbyhq.com/heron-power/5dbf22e3-41ba-40de-b428-6fab9934d6da/application?embed=true"
-    },
-    {
       "id": "be630d56d07b",
       "company": "Creative Artists Agency",
       "title": "Data Analytics Intern",
@@ -15150,16 +15060,6 @@
       "date_found": "2026-10-19",
       "source": "Simplify",
       "url": "https://caa.wd1.myworkdayjobs.com/en-US/Careers/job/Denver-CO/CAA-ICON-Data-Analytics-Intern---Summer-2027--Denver--CO-_JR9391"
-    },
-    {
-      "id": "7dff77e1ecc1",
-      "company": "Citco",
-      "title": "Software Engineer Intern",
-      "location": "Toronto, ON, Canada",
-      "country": "Canada",
-      "date_found": "2026-10-19",
-      "source": "Simplify",
-      "url": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964"
     },
     {
       "id": "32c372e395a6",
@@ -15590,16 +15490,6 @@
       "date_found": "2026-10-14",
       "source": "Simplify",
       "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Santa-Clara-California---United-States-of-America/Machine-Learning-Research-Perception-Intern---Spring-2027---Santa-Clara--CA_R00215332"
-    },
-    {
-      "id": "7a3ad921a61f",
-      "company": "Nissan Global",
-      "title": "People Analytics Intern",
-      "location": "Franklin, TN",
-      "country": "United States",
-      "date_found": "2026-10-14",
-      "source": "Simplify",
-      "url": "https://alliance.wd3.myworkdayjobs.com/en-US/nissanjobs/job/Franklin-Tennessee---United-States-of-America/People-Analytics-Intern---Summer-2027---Franklin--TN_R00214301"
     },
     {
       "id": "0ec0609fb355",
@@ -16190,16 +16080,6 @@
       "date_found": "2026-10-09",
       "source": "Simplify",
       "url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719520006"
-    },
-    {
-      "id": "d5597cecf70a",
-      "company": "SageSure",
-      "title": "Data Scientist Intern",
-      "location": "Jersey City, NJ",
-      "country": "United States",
-      "date_found": "2026-10-09",
-      "source": "Simplify",
-      "url": "https://www.sagesure.com/careers/current-job-openings/?gh_jid=4719514006"
     },
     {
       "id": "b8c142e8e3b3",
@@ -17572,6 +17452,16 @@
       "url": "https://caci.wd1.myworkdayjobs.com/external/job/Ashburn-VA-US/AI-Prompt-Engineer-High-School-Intern---Summer-2027_332816-1"
     },
     {
+      "id": "31f822bc440d",
+      "company": "Amazon",
+      "title": "Software Engineer Intern",
+      "location": "Seattle, WA",
+      "country": "United States",
+      "date_found": "2026-10-01",
+      "source": "Simplify",
+      "url": "https://amazon.jobs/en/jobs/10559746/software-development-engineer-intern-summer-2027-usa-amazon-dedicated-cloud-adc"
+    },
+    {
       "id": "621b4a79eddd",
       "company": "Vertosoft",
       "title": "Development Intern - AI",
@@ -17772,16 +17662,6 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8199958"
     },
     {
-      "id": "2f042204c54b",
-      "company": "CACI",
-      "title": "Software Engineer Intern",
-      "location": "Omaha, NE",
-      "country": "United States",
-      "date_found": "2026-09-29",
-      "source": "Simplify",
-      "url": "https://caci.wd1.myworkdayjobs.com/external/job/Omaha-NE-US/Software-Engineer-Intern---Summer-2027_332776"
-    },
-    {
       "id": "229565307643",
       "company": "Acuity",
       "title": "Finance AI Engineering Intern",
@@ -17950,16 +17830,6 @@
       "date_found": "2026-09-25",
       "source": "Simplify",
       "url": "https://careers.withwaymo.com/jobs?gh_jid=8233746"
-    },
-    {
-      "id": "8d7c9a788457",
-      "company": "Rockwell Automation",
-      "title": "AI Software Engineer Intern",
-      "location": "Mayfield Heights, OH",
-      "country": "United States",
-      "date_found": "2026-09-25",
-      "source": "Simplify",
-      "url": "https://rockwellautomation.wd1.myworkdayjobs.com/External_Rockwell_Automation/job/Mayfield-Heights-Ohio-United-States/Intern--AI-Software-Engineering--June-August-2027-_R26-6980-1"
     },
     {
       "id": "5a764425a912",
@@ -19212,6 +19082,16 @@
       "url": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/44449"
     },
     {
+      "id": "4f8df61c5487",
+      "company": "Micron Technology",
+      "title": "AI Hardware and Memory Systems Intern",
+      "location": "Folsom, CA",
+      "country": "United States",
+      "date_found": "2026-09-15",
+      "source": "Simplify",
+      "url": "https://micron.wd1.myworkdayjobs.com/External/job/Folsom-CA/Intern---AI-Hardware-and-Memory-Systems_JR111017"
+    },
+    {
       "id": "8b1dff47f1b0",
       "company": "Lunar Outpost",
       "title": "Ground Software Engineer Intern - Summer 2027",
@@ -19462,16 +19342,6 @@
       "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501054"
     },
     {
-      "id": "6027bca42ea4",
-      "company": "North Atlantic Industries",
-      "title": "Software Engineer Intern",
-      "location": "Bohemia, NY",
-      "country": "United States",
-      "date_found": "2026-09-14",
-      "source": "Simplify",
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4501273"
-    },
-    {
       "id": "cee68f2e76fd",
       "company": "NCR Atleos",
       "title": "Data Science Intern",
@@ -19712,16 +19582,6 @@
       "url": "https://jobs.ashbyhq.com/bedrock-robotics/c9c08251-6a42-4f9c-be4d-2621995cc8f9/application?embed=true"
     },
     {
-      "id": "1910f4ab15a7",
-      "company": "BDO Canada",
-      "title": "Full-Stack Developer Co-op Intern",
-      "location": "Toronto, ON, Canada",
-      "country": "Canada",
-      "date_found": "2026-09-14",
-      "source": "Simplify",
-      "url": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Full-Stack-Developer--January-2027-_JR7057"
-    },
-    {
       "id": "460819bd2795",
       "company": "Light",
       "title": "AI Engineer Intern",
@@ -19800,16 +19660,6 @@
       "date_found": "2026-09-11",
       "source": "Simplify",
       "url": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4971207101"
-    },
-    {
-      "id": "9e05c767e5ea",
-      "company": "Texas Instruments",
-      "title": "Systems Engineering Intern",
-      "location": "Knoxville, TN",
-      "country": "United States",
-      "date_found": "2026-09-11",
-      "source": "Simplify",
-      "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25017542"
     },
     {
       "id": "8644a9c93cc5",
@@ -20982,16 +20832,6 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8130867"
     },
     {
-      "id": "e8fc85dfc63b",
-      "company": "Stoke Space",
-      "title": "Software Intern",
-      "location": "Kent, WA",
-      "country": "United States",
-      "date_found": "2026-09-01",
-      "source": "Simplify",
-      "url": "https://stokespace.com/careers/current-openings?gh_jid=6176786004"
-    },
-    {
       "id": "cdf9dc2cdc2a",
       "company": "Sierra",
       "title": "Software Engineer Intern",
@@ -21250,16 +21090,6 @@
       "date_found": "2026-09-01",
       "source": "Simplify",
       "url": "https://egug.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26011607"
-    },
-    {
-      "id": "4e5f54c7c382",
-      "company": "AeroVironment",
-      "title": "Machine Learning Intern",
-      "location": "Centreville, VA",
-      "country": "United States",
-      "date_found": "2026-09-01",
-      "source": "Simplify",
-      "url": "https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Minneapolis-MN/Summer-2027-Machine-Learning-Intern_8389"
     },
     {
       "id": "e8083b089cde",
@@ -22792,6 +22622,16 @@
       "url": "https://jobs.bytedance.com/en/position/7670855041951795509/detail"
     },
     {
+      "id": "6d5f673d2ced",
+      "company": "Axon",
+      "title": "2027 US Electrical Engineering Internship",
+      "location": "Scottsdale, AZ",
+      "country": "United States",
+      "date_found": "2026-08-07",
+      "source": "Simplify",
+      "url": "https://job-boards.greenhouse.io/axontalentcommunity/jobs/7837252003"
+    },
+    {
       "id": "5ac75c6396e1",
       "company": "TikTok",
       "title": "Software Engineer Intern - Media Engine",
@@ -23582,6 +23422,16 @@
       "url": "https://thecarycompany.applytojob.com/apply/1gRuFg1wIp/AI-Automation-Intern"
     },
     {
+      "id": "866c26d21f23",
+      "company": "Stellar Science",
+      "title": "Scientific Software Developer Intern Co-op",
+      "location": "Albuquerque, NM",
+      "country": "United States",
+      "date_found": "2026-08-03",
+      "source": "Simplify",
+      "url": "https://stellarscience.applytojob.com/apply/my4AC4VXHI/Scientific-Software-Developer-Paid-CoopInternship"
+    },
+    {
       "id": "ad961c7ecac0",
       "company": "SpaceX",
       "title": "Software Engineering Intern/Co-op",
@@ -23620,16 +23470,6 @@
       "date_found": "2026-08-03",
       "source": "Simplify",
       "url": "https://www.samsara.com/company/careers/roles/8082093?gh_jid=8082093"
-    },
-    {
-      "id": "9070dce3dd76",
-      "company": "Prospect Equities",
-      "title": "Backend / Frontend Developer Intern",
-      "location": "Chicago, IL",
-      "country": "United States",
-      "date_found": "2026-08-03",
-      "source": "Simplify",
-      "url": "https://prospectequities.applytojob.com/apply/XTbzSAcNtg/Backend-Frontend-Developer-Intern"
     },
     {
       "id": "d269fe78b0f0",
@@ -23980,26 +23820,6 @@
       "date_found": "2026-07-21",
       "source": "Simplify",
       "url": "https://jobs.lever.co/shyftlabs/4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd/apply"
-    },
-    {
-      "id": "aacef83ebf21",
-      "company": "Phonely",
-      "title": "Software Engineer Intern - Multiple Teams",
-      "location": "SF",
-      "country": "United States",
-      "date_found": "2026-07-21",
-      "source": "Simplify",
-      "url": "https://jobs.ashbyhq.com/phonely/c83696cb-ca3a-4a9d-9e87-bfcf4f79fef5/application?embed=true"
-    },
-    {
-      "id": "376a92edd852",
-      "company": "Mistral AI",
-      "title": "Applied Scientist / Research Engineer Intern",
-      "location": "London, UK",
-      "country": "United Kingdom",
-      "date_found": "2026-07-21",
-      "source": "Simplify",
-      "url": "https://jobs.ashbyhq.com/mistral.ai/de46ba8b-00cb-4618-83df-66e15a78434e/application?embed=true"
     },
     {
       "id": "7544326db1dc",
@@ -25070,16 +24890,6 @@
       "date_found": "2026-05-12",
       "source": "Simplify",
       "url": "https://boards.greenhouse.io/neuralink/jobs/6594261003"
-    },
-    {
-      "id": "1c547281540c",
-      "company": "Heron Power",
-      "title": "Hardware Test Engineering Intern",
-      "location": "Santa Cruz, CA",
-      "country": "United States",
-      "date_found": "2026-05-11",
-      "source": "Simplify",
-      "url": "http://jobs.ashbyhq.com/heron-power/7c3f30a6-f806-4bf5-a94c-cb4dece20cb2/application"
     },
     {
       "id": "f76d87d79322",
